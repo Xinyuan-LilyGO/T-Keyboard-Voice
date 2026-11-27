@@ -4,6 +4,12 @@
 
 Board support for ESP32-S3 N16R8, with **7 standalone peripheral demos** and **1 Factory firmware containing all 18 board tests**.
 
+## Recommended Application Firmware
+
+We recommend the application firmware [EasyCoding-Deck](https://github.com/liurbinbin/EasyCoding-Deck). **The Agent tools currently integrated into this firmware are:** ChatGPT (Codex), Claude, MiMoCode, OpenClaw, WorkBuddy, Zcode, Hermes Agent, and DeepSeek Harness.
+
+The computer handles Agent integration, speech recognition, model conversations, and speech synthesis. The device handles the five-screen display, keys, audio capture and playback, status indicators, and power management. Connect the device to the computer through USB or secure Wi-Fi to view task status on the desktop mini screen, use the keys and voice controls, and talk with your own desktop companion.
+
 ## Build Options
 
 | Build system | Details |

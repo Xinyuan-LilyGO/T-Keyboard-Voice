@@ -4,6 +4,12 @@
 
 面向 ESP32-S3 N16R8 的板级驱动、**7 个独立外设 Demo** 和 **1 个 Factory 整机测试固件**。
 
+## 推荐应用固件
+
+推荐使用应用固件 [EasyCoding-Deck](https://github.com/liurbinbin/EasyCoding-Deck)。**该固件当前已接入的 Agent 工具：** ChatGPT（Codex）、Claude、MiMoCode、OpenClaw、WorkBuddy、Zcode、Hermes Agent 和 DeepSeek Harness。
+
+电脑负责 Agent 接入、语音识别、模型对话与语音合成；设备负责五屏显示、按键、音频采播、状态灯与电源管理。通过 USB 或安全 Wi-Fi 连接电脑，在桌面小屏上查看任务状态、使用按键语音，并与自己的桌面伙伴交谈。
+
 ## 构建入口
 
 | 入口 | 说明 |
